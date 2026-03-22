@@ -1,0 +1,1 @@
+# Bhumi_capital_2026.io
